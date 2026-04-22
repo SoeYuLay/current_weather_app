@@ -1,3 +1,4 @@
+import 'package:current_weather_app/core/flavor/flavor_model.dart';
 import 'package:current_weather_app/features/current_weather/presentation/bloc/remote/weather/remote_weather_bloc.dart';
 import 'package:current_weather_app/features/current_weather/presentation/bloc/remote/weather/remote_weather_state.dart';
 import 'package:current_weather_app/features/current_weather/presentation/bloc/theme/theme_bloc.dart';
@@ -13,7 +14,11 @@ class CurrentWeather extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final isDarkMode = context.watch<ThemeBloc>().state.themeMode == ThemeMode.dark;
-    return Scaffold(body: _buildBody(context, isDarkMode));
+    return Scaffold(
+      appBar: AppBar(
+        title: Text('Current Weather App ${FlavorConfig.instance.name}'),
+      ),
+      body: _buildBody(context, isDarkMode));
   }
 
   _buildBody(BuildContext context, bool isDarkMode) {

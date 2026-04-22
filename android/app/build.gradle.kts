@@ -38,23 +38,23 @@ android {
         }
     }
 
-    flavorDimensions "app"
+    flavorDimensions += "app"
 
     productFlavors {
-        dev {
-            dimension "app"
-            applicationIdSuffix ".dev"
-            versionNameSuffix "-dev"
+        create("dev") {
+            dimension = "app"
+            applicationIdSuffix = ".dev"
+            versionNameSuffix = "-dev"
             resValue("string", "app_name", "Current Weather App Dev")
         }
-        staging {
-            dimension "app"
-            applicationIdSuffix ".staging"
-            versionNameSuffix "-staging"
+        create("staging") {
+            dimension = "app"
+            applicationIdSuffix = ".staging"
+            versionNameSuffix = "-staging"
             resValue("string", "app_name", "Current Weather App Staging")
         }
-        prod {
-            dimension "app"
+        create("prod") {
+            dimension = "app"
             resValue("string", "app_name", "Current Weather App")
         }
     }
