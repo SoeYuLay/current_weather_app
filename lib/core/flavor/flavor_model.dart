@@ -1,4 +1,3 @@
-// ignore: constant_identifier_names
 enum FlavorType {dev, prod, staging}
 
 class FlavorConfig{
