@@ -14,7 +14,7 @@ class FlavorConfig{
     required String name,
     required String baseUrl,
   }) {
-    _instance ??= FlavorConfig(flavorType: flavorType, name: name, baseUrl: baseUrl);
+    _instance ??= FlavorConfig._(flavorType: flavorType, name: name, baseUrl: baseUrl);
     return _instance!;
   }
 
